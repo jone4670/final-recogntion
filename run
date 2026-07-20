@@ -1,0 +1,14 @@
+# 终端1: 启动 vision_detect（保持运行不关）
+conda activate yolov11
+source /opt/ros/humble/setup.bash
+cd /home/rm/test2
+python vision_detect.py
+
+# 终端2: 新开一个终端，运行 sorter
+conda activate yolov11
+source /opt/ros/humble/setup.bash
+cd /home/rm/test2
+python bean_sorter.py
+
+
+sudo chmod 666 /dev/ttyUSB0
